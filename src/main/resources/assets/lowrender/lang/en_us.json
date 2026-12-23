@@ -1,0 +1,4 @@
+{
+  "lowrender.zero": "0 (own chunk only)",
+  "lowrender.tooltip": "0: only the chunk you stand in. 1: its neighbours too. The world still loads as at 2."
+}

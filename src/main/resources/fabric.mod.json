@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "lowrender",
+  "version": "1.0.0",
+  "name": "Low Render",
+  "description": "Render distance 0 and 1 for Sodium",
+  "environment": "client",
+  "entrypoints": {
+    "sodium:config_api_user": ["com.lowrender.LowRenderSodiumConfig"]
+  },
+  "mixins": ["lowrender.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "sodium": ">=0.8.0"
+  }
+}
